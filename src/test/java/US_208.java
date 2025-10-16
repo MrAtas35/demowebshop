@@ -11,7 +11,7 @@ import java.time.Duration;
 
     public class US_208 extends BaseDriver {
     String email = "lunar.nova42@outlook.com";
-    String password = "12345++aA";
+    String password = "12345++aA-s";
     String firstName = "Gurhan";
     String lastName = "Atas";
     String city = "Chicago";
